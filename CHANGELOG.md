@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.33.2](https://github.com/openlayer-ai/openlayer-ts/compare/v0.33.1...v0.33.2) (2026-12-03)
+
+
+### Chores
+
+* **security:** bump uuid and patch vulnerable lockfile deps for dependabot alerts ([#237](https://github.com/openlayer-ai/openlayer-ts/issues/237)) ([d990c66](https://github.com/openlayer-ai/openlayer-ts/commit/d990c66bf98e5ea39376109b995ce6913e123162))
+
 ## [0.33.1](https://github.com/openlayer-ai/openlayer-ts/compare/v0.33.0...v0.33.1) (2026-11-03)
 
 
