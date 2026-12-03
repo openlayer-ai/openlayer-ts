@@ -31,7 +31,7 @@
     "commander": "^12.1.0",
     "openai": "^4.49.0",
     "performance-now": "^2.1.0",
-    "uuid": "^9.0.1"
+    "uuid": "^11.1.1"
   },
   "devDependencies": {
     "@anthropic-ai/claude-agent-sdk": "^0.2.111",
